@@ -17,6 +17,7 @@
     h2 { font-size: 1.2rem; color: #1a1a1a; margin-top: 36px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
     p, li { color: #444; }
     ul { padding-left: 20px; }
+    ul.detail li { margin-bottom: 8px; }
     .date { color: #888; font-size: 0.9rem; margin-bottom: 32px; }
     .contact { background: #f5f5f5; padding: 16px 20px; border-radius: 8px; margin-top: 12px; }
     .support-box {
@@ -66,32 +67,43 @@
   <hr class="divider" />
 
   <!-- ── POLITIQUE DE CONFIDENTIALITÉ ───────────────────────────────────── -->
+  <!-- La fenêtre « Politique de confidentialité » de la borne d'accueil
+       (dépôt lesBainsFidelity, src/Components/Modal/ConfidentialiteModal.tsx)
+       résume la section 6 : les deux textes doivent rester d'accord. -->
   <h1>Politique de confidentialité</h1>
-  <p class="date">Application : <strong>Les Bains d'Aulnay</strong> — Dernière mise à jour : 24 juin 2026</p>
 
   <h2>1. Responsable du traitement</h2>
   <p>Le responsable du traitement des données personnelles est :</p>
   <div class="contact">
     <strong>Les Bains d'Aulnay</strong><br />
     SIREN : 791 069 040<br />
-    Aulnay-sous-Bois, France<br />
+    1 avenue Antoine Bourdelle, 93600 Aulnay-sous-Bois, France<br />
     E-mail : <a href="mailto:lesbainsfidelite@gmail.com">lesbainsfidelite@gmail.com</a>
   </div>
 
-  <h2>2. Objet de l'application</h2>
+  <h2>2. Services concernés</h2>
   <p>
     L'application <em>Les Bains d'Aulnay</em> est l'espace client du complexe aquatique. Elle permet aux clients de consulter leurs forfaits, leur historique de visites, leurs points de fidélité et leurs avantages.
   </p>
+  <p>
+    Cette politique s'applique aussi à la borne d'accueil de l'établissement, sur laquelle les clients créent et utilisent leur carte de fidélité, et à la newsletter des Bains d'Aulnay (voir la <a href="#newsletter">section 6</a>).
+  </p>
 
   <h2>3. Données personnelles collectées</h2>
-  <p>Dans le cadre de la gestion du compte client, l'application traite les données suivantes :</p>
+  <p>Dans le cadre de la gestion du compte client et de la carte de fidélité, nous traitons les données suivantes :</p>
   <ul>
     <li>Nom et prénom</li>
+    <li>Genre</li>
+    <li>Date de naissance</li>
     <li>Numéro de téléphone</li>
     <li>Adresse e-mail</li>
+    <li>Code postal</li>
     <li>Historique des visites et des forfaits</li>
     <li>Points de fidélité</li>
   </ul>
+  <p>
+    Pour la newsletter, nous traitons uniquement votre adresse e-mail, ainsi que la date et le lieu de votre accord.
+  </p>
 
   <h2>4. Finalités du traitement</h2>
   <p>Ces données sont collectées et traitées pour les finalités suivantes :</p>
@@ -100,49 +112,85 @@
     <li>Consultation des forfaits et de l'historique de visites</li>
     <li>Suivi du programme de fidélité</li>
     <li>Communication avec le client (confirmation, informations)</li>
+    <li>Envoi de la newsletter, uniquement aux personnes qui l'ont demandée (voir la <a href="#newsletter">section 6</a>)</li>
   </ul>
 
   <h2>5. Base légale</h2>
   <p>
-    Le traitement est fondé sur l'exécution d'un contrat (article 6.1.b du RGPD) — la relation commerciale entre Les Bains d'Aulnay et ses clients — ainsi que sur l'intérêt légitime de l'entreprise à gérer son activité (article 6.1.f du RGPD).
+    Le traitement lié au compte client et au programme de fidélité est fondé sur l'exécution d'un contrat (article 6.1.b du RGPD) — la relation commerciale entre Les Bains d'Aulnay et ses clients — ainsi que sur l'intérêt légitime de l'entreprise à gérer son activité (article 6.1.f du RGPD).
+  </p>
+  <p>
+    L'envoi de la newsletter repose uniquement sur votre consentement (article 6.1.a du RGPD), que vous pouvez retirer à tout moment.
   </p>
 
-  <h2>6. Hébergement et sécurité des données</h2>
+  <h2 id="newsletter">6. Newsletter et e-mails d'offres</h2>
   <p>
-    Les données sont stockées sur un serveur privé virtuel (VPS) hébergé par <strong>OVHcloud</strong>, situé en France, au sein de l'Union européenne. Ce prestataire est soumis au droit européen en matière de protection des données.
+    La newsletter des Bains d'Aulnay (offres, promotions et actualités) n'est envoyée qu'aux personnes qui l'ont demandée.
   </p>
+  <ul class="detail">
+    <li>
+      <strong>Inscription volontaire</strong> : elle se fait sur la borne d'accueil de l'établissement, en saisissant votre adresse e-mail et en cochant la case « J'accepte de recevoir par e-mail les offres, promotions et actualités des Bains d'Aulnay ». Cette case n'est jamais cochée d'avance : sans ce geste, rien n'est enregistré.
+    </li>
+    <li>
+      <strong>Indépendante de la carte de fidélité</strong> : avoir un compte client ou une carte de fidélité ne vous abonne pas à la newsletter. Les adresses e-mail des comptes clients ne sont pas ajoutées à la liste de diffusion sans cet accord.
+    </li>
+    <li>
+      <strong>Preuve de votre accord</strong> : nous enregistrons votre adresse e-mail, ainsi que la date et le lieu de votre accord (la borne d'accueil).
+    </li>
+    <li>
+      <strong>Désinscription</strong> : chaque e-mail contient un lien de désinscription. Vous pouvez aussi nous écrire à <a href="mailto:lesbainsfidelite@gmail.com">lesbainsfidelite@gmail.com</a>. Nous cessons alors de vous envoyer la newsletter.
+    </li>
+    <li>
+      <strong>Envoi</strong> : la newsletter est envoyée par l'intermédiaire de SendGrid (société Twilio), à qui votre adresse e-mail est transmise à cette seule fin.
+    </li>
+  </ul>
+
+  <h2>7. Hébergement, prestataires et sécurité</h2>
+  <p>
+    Les données des comptes clients et de la newsletter sont hébergées dans l'Union européenne. Nos principaux prestataires techniques sont :
+  </p>
+  <ul class="detail">
+    <li><strong>MongoDB Atlas</strong> : base de données, hébergée à Paris (France) dans les centres de données d'Amazon Web Services</li>
+    <li><strong>Render</strong> : serveur du programme de fidélité et de la newsletter, situé à Francfort (Allemagne)</li>
+    <li><strong>OVHcloud</strong> : serveur situé en France, pour l'application et la caisse (forfaits, visites) et pour l'envoi des e-mails liés à votre compte</li>
+    <li><strong>Netlify</strong> : diffusion des pages de nos applications web, sans stockage des données de votre compte</li>
+  </ul>
   <p>
     L'accès aux données est protégé par authentification et est limité au seul personnel habilité de l'établissement.
   </p>
 
-  <h2>7. Durée de conservation</h2>
+  <h2>8. Durée de conservation</h2>
   <p>
     Les données clients sont conservées pendant la durée de la relation commerciale et au-delà, pour une durée maximale de <strong>3 ans</strong> à compter du dernier contact ou de la dernière transaction, conformément aux obligations légales comptables et fiscales.
   </p>
+  <p>
+    Pour la newsletter, votre adresse e-mail est utilisée tant que vous restez abonné. Dès votre désinscription, nous cessons de vous écrire ; la trace de votre accord et de votre désinscription est conservée pour pouvoir en justifier et respecter votre choix. Vous pouvez en demander l'effacement.
+  </p>
 
-  <h2>8. Droits des personnes concernées</h2>
+  <h2>9. Droits des personnes concernées</h2>
   <p>Conformément au RGPD, toute personne dont les données sont traitées dispose des droits suivants :</p>
   <ul>
     <li><strong>Droit d'accès</strong> : obtenir une copie des données la concernant</li>
     <li><strong>Droit de rectification</strong> : corriger des données inexactes</li>
     <li><strong>Droit à l'effacement</strong> : demander la suppression des données</li>
     <li><strong>Droit d'opposition</strong> : s'opposer à un traitement</li>
+    <li><strong>Droit de retirer son consentement</strong> : se désinscrire de la newsletter à tout moment, par le lien présent dans chaque e-mail ou en nous écrivant</li>
     <li><strong>Droit à la portabilité</strong> : recevoir ses données dans un format structuré</li>
   </ul>
   <p>
     Pour exercer ces droits, contactez-nous à <a href="mailto:lesbainsfidelite@gmail.com">lesbainsfidelite@gmail.com</a>.
   </p>
 
-  <h2>9. Partage des données</h2>
+  <h2>10. Partage des données</h2>
   <p>
-    Les données personnelles collectées ne sont ni vendues, ni louées, ni transmises à des tiers à des fins commerciales. Elles peuvent être partagées uniquement avec des prestataires techniques intervenant dans le cadre de l'hébergement et de la maintenance de l'application, dans le respect du RGPD.
+    Les données personnelles collectées ne sont ni vendues, ni louées, ni transmises à des tiers à des fins commerciales. Elles sont partagées uniquement avec des prestataires techniques (voir la section 7) intervenant pour l'hébergement, la maintenance de nos applications et l'envoi de nos messages, dans le respect du RGPD.
   </p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>Pour toute question relative à cette politique de confidentialité ou à l'exercice de vos droits :</p>
   <div class="contact">
     <strong>Les Bains d'Aulnay</strong><br />
-    Aulnay-sous-Bois, France<br />
+    1 avenue Antoine Bourdelle, 93600 Aulnay-sous-Bois, France<br />
     E-mail : <a href="mailto:lesbainsfidelite@gmail.com">lesbainsfidelite@gmail.com</a>
   </div>
   <br />
